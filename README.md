@@ -45,6 +45,7 @@ The names of the entries should be self-explanatory.
         maxFirstLineLength : 60,
 
         // this is a good default to prevent overflows in shell console and Github UI
+        // Both maxLineLength and maxFirstLineLength ignore trailing whitespace.
         maxLineLength : 80,
 
         regexes : {
